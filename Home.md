@@ -1,1 +1,1 @@
-Welcome to the tei_text wiki!
+Welcome! I invite you to share how you have used (or plan to use) the IU Libraries TEI/XML and plain text files from
