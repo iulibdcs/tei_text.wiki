@@ -21,4 +21,8 @@ The following e-text collections are available for use, re-use, experimentation 
 * Migrated from TEI P3 (SGML) to TEI P5
 
 ***
+## Terms of Use
+<a rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US">Creative Commons Attribution-NonCommercial 3.0 Unported License</a>.
+
+***
 * Encoding Level: Reference to the  [Best Practices for TEI in Libraries](http://www.tei-c.org/SIG/Libraries/teiinlibraries/)(levels of encoding, 1-5)
