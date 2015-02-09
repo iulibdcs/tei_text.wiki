@@ -9,32 +9,29 @@ I did a quick & dirty import of the 9,570,731 words
 'vwwp_tei' P5 corpus[1] into TXM for experiment and
 the result is sufficiently readable to be shared
 (thanks to Alexei Lavrentiev for help)[2].
-So, if you want to browse and analyze your corpus with TXM
-you can download its TXM bundled binary version from here:
-http://partage-fichiers.ens-lyon.fr/ddvk44pr6o
-(available for one month, same license as original files)[3]
 
-To use the file, first install TXM from Sourceforge:
+If you want to browse and analyze the VWWP corpus locally with the desktop version of TXM (for Windows, Mac OS X or Linux) you can download the TXM bundled binary version of the VWWP corpus from the [TXM demo portal](http://portal.textometrie.org/demo/?command=download&path=/VWWP) ~~here:
+http://partage-fichiers.ens-lyon.fr/ddvk44pr6o
+(available for one month, same license as original files)[3]~~ (the first version of the VWWP binary corpus is outdated)
+
+* To use the file, first install the TXM sofware from Sourceforge:
 https://sourceforge.net/projects/txm
-Then load the corpus into TXM with the "File > Load" command
+* Then load the corpus into TXM with the "File > Load" command
 pointing to the file directly (don't unzip the file)[4].
 
 If you don't want to install the desktop version of TXM,
 you can give it a try directly from a web browser through
-our on line TXM demo portal[5].
-Just point your browser to:
-http://portal.textometrie.org/demo/?locale=en
-To use the corpus, click on the 'VWWP' corpus name and use
+our on line [TXM demo portal](http://portal.textometrie.org/demo/?locale=en)[5].
+
+* To use the corpus, click on the 'VWWP' corpus icon and use
 the commands available in the tool bar. For more instructions,
 please have a look at the BFM portal tutorial (in French sorry):
 http://portal.textometrie.org/bfm/files/Tutoriel_TXM_BFM_V1.pdf
 
-For an overview, here are the most frequent single plain word
-lemmas of that corpus (nouns and adjectives), followed by their
-number of occurrences:
-man 18075, little 15090, good 14202, day 13342, time 12961,
-life 11750, thing 11676, hand 11288, woman 10896, eye 10849,
-old 10832, own 10150, great 10145, child 8376, way 8158,
+For an overview, here are the most frequent lemma of the corpus (considering only nouns and adjectives), followed by their number of occurrences (some sample words have direct links to their concordance processing into the TXM demo portal. There, double-click on a concordance line to read the occurrence highlighted into the original text edition):
+[man](http://portal.textometrie.org/demo/?command=concordance&path=/VWWP&query=%5Benlemma=%22man%22%5D) 18075, [little](http://portal.textometrie.org/demo/?command=concordance&path=/VWWP&query=%5Benlemma=%22little%22%5D) 15090, [good](http://portal.textometrie.org/demo/?command=concordance&path=/VWWP&query=%5Benlemma=%22good%22%5D) 14202, [day](http://portal.textometrie.org/demo/?command=concordance&path=/VWWP&query=%5Benlemma=%22time%22%5D) 13342, time 12961,
+life 11750, thing 11676, hand 11288, [woman](http://portal.textometrie.org/demo/?command=concordance&path=/VWWP&query=%5Benlemma=%22woman%22%5D) 10896, [eye](http://portal.textometrie.org/demo/?command=concordance&path=/VWWP&query=%5Benlemma=%22eye%22%5D) 10849,
+old 10832, own 10150, great 10145, [child](http://portal.textometrie.org/demo/?command=concordance&path=/VWWP&query=%5Benlemma=%22child%22%5D) 8376, way 8158,
 heart 8143, face 7237, young 7059, year 6777, last 6775,
 such 6681, world 6588, word 6575, night 6426, love 6297,
 nothing 6232, people 6137, many 6054, head 5934, room 5686,
@@ -54,10 +51,9 @@ ___ Notes
 the corpus from Github at once. So if someone is interested,
 here are the two (quick&dirty level 2) Bash command lines I used
 to get the files:
-wget https://github.com/iulibdcs/tei_text/tree/master/vwwp_tei -O - |
-grep VAB |sed -e 's/.*title="//g' -e 's/.xml".*//g' >text-names.txt
-for f in `cat text-names.txt `; do wget
-"https://raw.github.com/iulibdcs/tei_text/master/vwwp_tei/$f.xml"; done
+    wget https://github.com/iulibdcs/tei_text/tree/master/vwwp_tei -O - |
+    grep VAB |sed -e 's/.*title="//g' -e 's/.xml".*//g' >text-names.txt
+    for f in `cat text-names.txt `; do wge"https://raw.github.com/iulibdcs/tei_text/master/vwwp_tei/$f.xml"; done`
 
 2. The XML TEI P5 files have been imported with
 the genuine 'XML-TEI BFM' import module (specifically
