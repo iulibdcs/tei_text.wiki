@@ -53,7 +53,7 @@ here are the two (quick&dirty level 2) Bash command lines I used
 to get the files:
     wget https://github.com/iulibdcs/tei_text/tree/master/vwwp_tei -O - |
     grep VAB |sed -e 's/.*title="//g' -e 's/.xml".*//g' >text-names.txt
-    for f in `cat text-names.txt `; do wge"https://raw.github.com/iulibdcs/tei_text/master/vwwp_tei/$f.xml"; done`
+    for f in `cat text-names.txt`; do wget "https://raw.github.com/iulibdcs/tei_text/master/vwwp_tei/$f.xml"; done`
 
 2. The XML TEI P5 files have been imported with
 the genuine 'XML-TEI BFM' import module (specifically
